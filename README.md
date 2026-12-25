@@ -31,7 +31,7 @@ When services are inactive, the first request may take approximately **3 minutes
 3. After all backend services have started, open or refresh the frontend.
 4. Try the application features.
 
-Opening only the frontend or API Gateway may not start every dependent backend service. Please allow a few minutes for inactive services to become available.
+Opening only the frontend or API Gateway may not start every dependent backend service. Please allow a few minutes for inactive services to become available. Because the backend runs on free hosting instances, API requests may also be slower than usual, especially on the first request after inactivity. Response times can vary while the free instances wake up and process requests.
 
 **OTP limitation:** The current Twilio Verify free/test configuration is restricted to the project owner's verified phone number. OTP delivery to other phone numbers may not work.
 
